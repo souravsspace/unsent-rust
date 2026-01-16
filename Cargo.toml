@@ -1,7 +1,7 @@
 [package]
 name = "unsent"
 version = "1.0.3"
-edition = "2024"
+edition = "2021"
 authors = ["unsent"]
 license = "MIT"
 description = "Rust SDK for the Unsent API - Send transactional emails with ease"
